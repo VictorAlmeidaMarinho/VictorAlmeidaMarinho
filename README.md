@@ -5,7 +5,7 @@
     <a href = "https://www.linkedin.com/in/victor-almeida-marinho-rego-43889a330/">
         <img src = "https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white">
     </a>
-    <a href = "https://mail.google.com/mail/u/0/#inbox?compose=new">
+    <a href="mailto:v.almeida.m.r@gmail.com">
         <img src = "https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
     </a>
 </p>
@@ -21,12 +21,20 @@
 - 🚀 Looking for opportunities to apply and expand my knowledge in **embedded systems** and **automation**
 
 ---
+### 📊 Git Stats
+
 ### 📊 Stats
 
-<div align="center">
-    <img height = "150" img src = "https://github-readme-stats.vercel.app/api?username=VictorAlmeidaMarinho&show_icons=true&theme=tokyonight"/>
-    <img height = "150" img src = "https://github-readme-stats.vercel.app/api/top-langs/?username=VictorAlmeidaMarinho&layout=compact&theme=tokyonight"/>
-</div>
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github-readme-stats.vercel.app/api?username=VictorAlmeidaMarinho&show_icons=true&theme=tokyonight"/>
+    </td>
+    <td>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VictorAlmeidaMarinho&layout=compact&theme=tokyonight"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
