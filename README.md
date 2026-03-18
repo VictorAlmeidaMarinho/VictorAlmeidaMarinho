@@ -23,13 +23,9 @@
 ---
 ### 📊 Git Stats
 
-<table align="center">
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VictorAlmeidaMarinho&layout=compact&theme=tokyonight"/>
-    </td>
-  </tr>
-</table>
+<div align="center">
+    <img height = "150" img src = "https://github-readme-stats.vercel.app/api?username=VictorAlmeidaMarinho&show_icons=true&theme=tokyonight"/>
+</div>
 
 ---
 
