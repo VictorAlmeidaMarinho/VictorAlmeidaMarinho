@@ -23,8 +23,8 @@
 ---
 ### 📊 Stats
 
-<div>
-    <img height = "163" img src = "https://github-readme-stats.vercel.app/api?username=VictorAlmeidaMarinho&show_icons=true&theme=tokyonight"/>
+<div align="center">
+    <img height = "150" img src = "https://github-readme-stats.vercel.app/api?username=VictorAlmeidaMarinho&show_icons=true&theme=tokyonight"/>
     <img height = "150" img src = "https://github-readme-stats.vercel.app/api/top-langs/?username=VictorAlmeidaMarinho&layout=compact&theme=tokyonight"/>
 </div>
 
