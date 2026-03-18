@@ -2,7 +2,7 @@
 ---
 <h1 align="center"> Hi, I'm Victor Almeida 👋</h1>
 <p align="center">
-    <a href = "https://www.linkedin.com/in/victor-almeida-marinho-rego-43889a330/">
+    <a href="https://mail.google.com/mail/?view=cm&to=v.almeida.m.r@gmail.com">
         <img src = "https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white">
     </a>
     <a href="mailto:v.almeida.m.r@gmail.com">
