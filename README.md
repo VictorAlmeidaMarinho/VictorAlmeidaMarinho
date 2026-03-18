@@ -23,13 +23,8 @@
 ---
 ### 📊 Git Stats
 
-### 📊 Stats
-
 <table align="center">
   <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=VictorAlmeidaMarinho&show_icons=true&theme=tokyonight"/>
-    </td>
     <td>
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VictorAlmeidaMarinho&layout=compact&theme=tokyonight"/>
     </td>
